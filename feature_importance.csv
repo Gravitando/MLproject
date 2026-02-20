@@ -1,0 +1,21 @@
+Feature,Importance
+Have you ever had suicidal thoughts ?,0.23735534008226572
+Pressure_Index,0.10741514319882267
+Academic Pressure,0.09886849472511713
+Age,0.09423669422222268
+CGPA,0.09258059779329507
+Financial Stress,0.08737118017891633
+Work/Study Hours,0.06748175484794763
+Risk_Score,0.06708001293755403
+Study Satisfaction,0.04556717570977967
+Dietary Habits_Unhealthy,0.024148460777501938
+Gender,0.015177436001857036
+Family History of Mental Illness,0.014769872881300756
+Dietary Habits_Moderate,0.012413549884113336
+Sleep Duration_Less than 5 hours,0.012256471233738268
+Sleep Duration_7-8 hours,0.011663758219251532
+Sleep Duration_More than 8 hours,0.011249837809831574
+Dietary Habits_Others,0.00016797003557743995
+Sleep Duration_Others,0.00011141103067493677
+Job Satisfaction,6.911261039689763e-05
+Work Pressure,1.5725819835235387e-05
